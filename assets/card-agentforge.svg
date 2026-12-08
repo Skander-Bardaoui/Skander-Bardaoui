@@ -1,0 +1,42 @@
+<svg width="520" height="320" viewBox="0 0 520 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AgentForge — DEVTOOLS / AI project">
+<title>AgentForge — DEVTOOLS / AI</title>
+<defs>
+  <linearGradient id="card6" x1="0" y1="0" x2="520" y2="320" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#071619"/><stop offset="1" stop-color="#040D0F"/>
+  </linearGradient>
+  <radialGradient id="glow6" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(80 40) rotate(40) scale(300 300)">
+    <stop stop-color="#F472B6" stop-opacity=".13"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="accent6" x1="28" y1="0" x2="170" y2="0" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#F472B6" stop-opacity=".85"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="grid6" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#5EEAD4" stroke-opacity=".035"/></pattern>
+</defs>
+<rect x=".5" y=".5" width="519" height="319" rx="20" fill="url(#card6)" stroke="#103B40"/>
+<rect x=".5" y=".5" width="519" height="319" rx="20" fill="url(#grid6)"/>
+<rect x=".5" y=".5" width="519" height="319" rx="20" fill="url(#glow6)"/>
+<rect x="28" y="24" width="150" height="1.5" fill="url(#accent6)"/>
+
+<text x="28" y="43" font-family="Consolas, 'Courier New', monospace" fill="#F472B6" font-size="12.5" letter-spacing="1.3">06</text>
+<line x1="64" y1="39" x2="90" y2="39" stroke="#134E4A"/>
+<text x="100" y="43" font-family="Consolas, 'Courier New', monospace" fill="#64748B" font-size="10.5" letter-spacing="1.2">DEVTOOLS / AI</text>
+<path d="M474 32l14 0 0 14M488 32l-20 20" stroke="#F472B6" stroke-opacity=".7" stroke-width="1.4"/>
+
+<text x="28" y="104" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#E2E8F0" font-size="32" font-weight="700" letter-spacing="-.4">AgentForge</text>
+<text x="28" y="142" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#94A3B8" font-size="15">Enterprise desktop workspace:</text><text x="28" y="163" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#94A3B8" font-size="15">scaffold projects, verify your</text><text x="28" y="184" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#94A3B8" font-size="15">toolchain, generate agent context.</text>
+<g transform="translate(344 44)">
+  <circle cx="76" cy="76" r="70" stroke="#123B40"/>
+  <circle cx="76" cy="76" r="60" stroke="#F472B6" stroke-opacity=".28" stroke-dasharray="3 8"/>
+  <path d="M76 28L120 48L76 68L32 48L76 28Z" stroke="#F472B6" stroke-width="1.8" stroke-linejoin="round" fill="#F472B6" fill-opacity=".07"/>
+  <path d="M32 66L76 86L120 66" stroke="#F472B6" stroke-opacity=".55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 86L76 106L120 86" stroke="#F472B6" stroke-opacity=".3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="76" cy="48" r="4" fill="#F472B6"/>
+  <path d="M76 122v12M70 128h12" stroke="#F472B6" stroke-opacity=".45" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M18 20h10M23 15v10M132 132h10M137 127v10" stroke="#F472B6" stroke-opacity=".35"/>
+</g>
+
+<line x1="28" y1="210" x2="492" y2="210" stroke="#0F2E33"/>
+<rect x="28" y="224" width="80" height="27" rx="13.5" fill="#06181C" stroke="#123B40"/><text x="68" y="242" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" fill="#CBD5E1" font-size="12.5">Electron</text><rect x="116" y="224" width="59" height="27" rx="13.5" fill="#06181C" stroke="#123B40"/><text x="145.5" y="242" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" fill="#CBD5E1" font-size="12.5">React</text><rect x="183" y="224" width="94" height="27" rx="13.5" fill="#06181C" stroke="#123B40"/><text x="230" y="242" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" fill="#CBD5E1" font-size="12.5">TypeScript</text><rect x="285" y="224" width="59" height="27" rx="13.5" fill="#06181C" stroke="#123B40"/><text x="314.5" y="242" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" fill="#CBD5E1" font-size="12.5">Vite</text>
+<text x="28" y="300" font-family="Consolas, 'Courier New', monospace" fill="#475569" font-size="11" letter-spacing="1.2">// AGENTFORGE / DEVTOOLS</text>
+<text x="492" y="300" text-anchor="end" font-family="Consolas, 'Courier New', monospace" fill="#F472B6" font-size="12.5" letter-spacing="1.1">VIEW PROJECT ↗</text>
+</svg>

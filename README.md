@@ -27,6 +27,7 @@
   <a href="https://github.com/Skander-Bardaoui/EduSpark"><img src="assets/card-eduspark.svg" alt="EduSpark — multi-university education hub" width="49%" /></a>
   <a href="https://github.com/Skander-Bardaoui/Gestion-Formation-Front"><img src="assets/card-stirforma.svg" alt="StirForma — training management platform" width="49%" /></a>
   <a href="https://github.com/Skander-Bardaoui/AgentVault"><img src="assets/card-agentvault.svg" alt="AgentVault — local-first Windows monitor for AI coding agents" width="49%" /></a>
+  <a href="https://github.com/Skander-Bardaoui/AgentForge"><img src="assets/card-agentforge.svg" alt="AgentForge — desktop workspace for scaffolding projects and generating AI agent context" width="49%" /></a>
 </div>
 
 <p align="center">
