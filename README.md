@@ -14,11 +14,8 @@
   <a href="https://www.linkedin.com/in/skander-bardaoui-b916091a5/"><img src="assets/link-linkedin.svg" alt="LinkedIn — connect" height="42" /></a>
   <a href="mailto:skander.bardaoui@esprit.tn"><img src="assets/link-email.svg" alt="Email — say hello" height="42" /></a>
   <a href="mailto:skander.bardaoui@esprit.tn?subject=PFE%202027%20Opportunity"><img src="assets/link-status.svg" alt="Open to PFE 2027" height="42" /></a>
+  <img src="https://raw.githubusercontent.com/Skander-Bardaoui/Skander-Bardaoui/output/views-chip.svg" alt="Profile views" height="42" />
 </div>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fhit%2Fskander-bardaoui%2Fprofile-views&amp;query=value&amp;label=PROFILE%20VIEWS&amp;color=22D3EE&amp;labelColor=04171A&amp;style=flat-square&amp;logo=data:image/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDVDNy4zIDUgMy4yIDcuOCAxLjMgMTJjMS45IDQuMiA2IDcgMTAuNyA3czguOC0yLjggMTAuNy03QzIwLjggNy44IDE2LjcgNSAxMiA1em0wIDExLjVhNC41IDQuNSAwIDExMC05IDQuNSA0LjUgMCAwMTAgOXptMC03LjJhMi43IDIuNyAwIDEwMCA1LjQgMi43IDIuNyAwIDAwMC01LjR6Ii8%2BPC9zdmc%2B" alt="Profile views counter" />
-</p>
 
 <p align="center">
   <sub><code>NOW</code> Building <a href="https://github.com/Skander-Bardaoui/PI-DEV-FRONT">NovaEntra</a> &amp; the AI oral-exam coach &nbsp;·&nbsp; <code>TARGET</code> PFE 2026 — Full-Stack / BI &nbsp;·&nbsp; <code>BASE</code></sub>
