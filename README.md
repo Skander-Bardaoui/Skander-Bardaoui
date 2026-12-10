@@ -69,7 +69,9 @@
 </div>
 
 <div align="center">
-<a href="https://www.linkedin.com/in/skander-bardaoui-b916091a5/"><img src="https://img.shields.io/badge/LINKEDIN-SKANDER--BARDAOUI-0A66C2?style=flat-square&amp;labelColor=04171A&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a> <a href="https://github.com/Skander-Bardaoui"><img src="https://img.shields.io/badge/GITHUB-SKANDER--BARDAOUI-E2E8F0?style=flat-square&amp;labelColor=04171A&amp;logo=github&amp;logoColor=E2E8F0" alt="GitHub" /></a> <a href="https://skander-bardaoui.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-SKANDER--BARDAOUI-22D3EE?style=flat-square&amp;labelColor=04171A&amp;logo=googlechrome&amp;logoColor=04171A" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/skander-bardaoui-b916091a5/"><img src="assets/link-linkedin.svg" alt="LinkedIn — connect" height="42" /></a>
+  <a href="https://github.com/Skander-Bardaoui"><img src="assets/link-github.svg" alt="GitHub — Skander-Bardaoui" height="42" /></a>
+  <a href="https://skander-bardaoui.netlify.app/"><img src="assets/link-portfolio.svg" alt="Portfolio — visit site" height="42" /></a>
 </div>
 
 <p align="center">
