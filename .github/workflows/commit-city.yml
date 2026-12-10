@@ -11,10 +11,6 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: profile-assets
-  cancel-in-progress: false
-
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -27,12 +23,6 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Restore other output assets
-        run: |
-          mkdir -p dist
-          git fetch --depth 1 origin output || true
-          git archive FETCH_HEAD 2>/dev/null | tar -x -C dist || true
 
       - name: Generate commit city
         env:
