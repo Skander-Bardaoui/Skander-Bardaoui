@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
-"""Generate the profile-views chip SVG from the komarev view counter."""
+"""Generate the profile-views chip SVG from the abacus view counter.
 
+The visible chip is rebuilt on a schedule; views are counted by a 1x1
+shields badge in the README that hits the abacus /hit endpoint on each
+profile load. Reading /get here has no side effect, so refreshes never
+inflate the number.
+"""
+
+import json
 import os
-import re
 import urllib.request
 
 OUT_DIR = "dist"
-COUNTER_URL = (
-    "https://komarev.com/ghpvc/?username=Skander-Bardaoui"
-    "&label=PROFILE+VIEWS&color=22D3EE&labelColor=04171A&style=flat-square"
-)
+READ_URL = "https://abacus.jasoncameron.dev/get/skander-bardaoui/profile-views"
 
 CHIP_TEMPLATE = '''<svg width="{width}" height="42" viewBox="0 0 {width} 42" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Profile views: {label}">
 <defs>
@@ -29,13 +32,10 @@ CHIP_TEMPLATE = '''<svg width="{width}" height="42" viewBox="0 0 {width} 42" fil
 
 
 def fetch_count():
-    req = urllib.request.Request(COUNTER_URL, headers={"User-Agent": "profile-views-chip"})
+    req = urllib.request.Request(READ_URL, headers={"User-Agent": "profile-views-chip"})
     with urllib.request.urlopen(req, timeout=30) as resp:
-        svg = resp.read().decode("utf-8", "replace")
-    match = re.search(r">(\d+)<", svg)
-    if not match:
-        raise ValueError("view count not found in counter response")
-    return int(match.group(1))
+        data = json.load(resp)
+    return int(data["value"])
 
 
 def main():
