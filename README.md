@@ -15,6 +15,7 @@
   <a href="mailto:skander.bardaoui@esprit.tn"><img src="assets/link-email.svg" alt="Email — say hello" height="42" /></a>
   <a href="mailto:skander.bardaoui@esprit.tn?subject=PFE%202027%20Opportunity"><img src="assets/link-status.svg" alt="Open to PFE 2027" height="42" /></a>
   <img src="https://raw.githubusercontent.com/Skander-Bardaoui/Skander-Bardaoui/output/views-chip.svg" alt="Profile views" height="42" />
+  <img src="https://komarev.com/ghpvc/?username=Skander-Bardaoui&amp;label=PROFILE+VIEWS&amp;color=22D3EE&amp;labelColor=04171A&amp;style=flat-square" alt="" width="1" height="1" />
 </div>
 
 <p align="center">

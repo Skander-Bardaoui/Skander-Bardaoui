@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Generate the profile-views chip SVG from GitHub repo traffic, cumulatively."""
+"""Generate the profile-views chip SVG from the komarev view counter."""
 
-import json
 import os
-import urllib.error
+import re
 import urllib.request
 
 OUT_DIR = "dist"
-STATE_URL = "https://raw.githubusercontent.com/{repo}/output/views-state.json"
-API_VIEWS = "https://api.github.com/repos/{repo}/traffic/views"
+COUNTER_URL = (
+    "https://komarev.com/ghpvc/?username=Skander-Bardaoui"
+    "&label=PROFILE+VIEWS&color=22D3EE&labelColor=04171A&style=flat-square"
+)
 
 CHIP_TEMPLATE = '''<svg width="{width}" height="42" viewBox="0 0 {width} 42" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Profile views: {label}">
 <defs>
@@ -27,61 +28,30 @@ CHIP_TEMPLATE = '''<svg width="{width}" height="42" viewBox="0 0 {width} 42" fil
 '''
 
 
-def get_json(url, token):
-    req = urllib.request.Request(
-        url,
-        headers={
-            "Authorization": f"Bearer {token}",
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "profile-views-chip",
-        },
-    )
+def fetch_count():
+    req = urllib.request.Request(COUNTER_URL, headers={"User-Agent": "profile-views-chip"})
     with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.load(resp)
-
-
-def get_previous_state(repo):
-    try:
-        with urllib.request.urlopen(STATE_URL.format(repo=repo), timeout=20) as resp:
-            state = json.load(resp)
-        return int(state.get("cumulative", 0)), state.get("last_date"), int(state.get("last_count", 0))
-    except (urllib.error.URLError, urllib.error.HTTPError, ValueError):
-        return None, None, 0
+        svg = resp.read().decode("utf-8", "replace")
+    match = re.search(r">(\d+)<", svg)
+    if not match:
+        raise ValueError("view count not found in counter response")
+    return int(match.group(1))
 
 
 def main():
-    token = os.environ["GITHUB_TOKEN"]
-    repo = os.environ["GITHUB_REPOSITORY"]
+    try:
+        count = fetch_count()
+    except Exception as exc:  # keep the previous chip if the counter is unreachable
+        print(f"skip: could not read counter ({exc})")
+        return
 
-    data = get_json(API_VIEWS.format(repo=repo), token)
-    days = {d["timestamp"][:10]: int(d["count"]) for d in data.get("views", [])}
-
-    cumulative, last_date, last_count = get_previous_state(repo)
-    if cumulative is None:
-        cumulative = sum(days.values())
-        if days:
-            last_date = max(days)
-            last_count = days[last_date]
-    else:
-        if last_date in days:
-            cumulative += days[last_date] - last_count
-        for day in sorted(days):
-            if last_date is None or day > last_date:
-                cumulative += days[day]
-                last_date = day
-        if last_date in days:
-            last_count = days[last_date]
-
-    label = f"{cumulative:,}"
+    label = f"{count:,}"
     width = 192
     svg = CHIP_TEMPLATE.format(width=width, inner=width - 1, value_x=width - 16, label=label)
 
     os.makedirs(OUT_DIR, exist_ok=True)
     with open(os.path.join(OUT_DIR, "views-chip.svg"), "w", encoding="utf-8") as fh:
         fh.write(svg)
-    with open(os.path.join(OUT_DIR, "views-state.json"), "w", encoding="utf-8") as fh:
-        json.dump({"cumulative": cumulative, "last_date": last_date, "last_count": last_count}, fh, indent=2)
-
     print(f"views chip generated: {label}")
 
 
